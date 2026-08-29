@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# ML Models
+*.pkl
+*.joblib
+
+# Large datasets
+backend/dataset/
+cognitive/CognitiveGuard-AI/backend/dataset/
+
+# Uploads
+backend/uploads/
+cognitive/CognitiveGuard-AI/backend/uploads/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
